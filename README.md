@@ -10,7 +10,7 @@
 
 <!-- ── Role / Tagline typing animation ─────────────────────── -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=750&height=40&lines=Software+Engineer+%C2%B7+Flutter+%26+Full-Stack+Developer;Building+digital+solutions+for+community+impact;Jimma+University+%E2%86%92+EagleLion+System+Technology;Open+Source+%7C+AI+%7C+Emerging+Technology" alt="tagline"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=750&height=40&lines=Software+Engineer+%C2%B7+Flutter+%26+Full-Stack+Developer;Building+digital+solutions+for+community+impact;Software+Engineer+%40+OTech+%C2%B7+ex-EagleLion+Intern;Open+Source+%7C+AI+%7C+Emerging+Technology" alt="tagline"/>
 </a>
 
 <img width="360" src="https://capsule-render.vercel.app/api?type=rect&color=0:FFD700,50:7C3AED,100:2563EB&height=4&animation=blink&section=footer"/>
@@ -48,7 +48,7 @@
 
 ### About Me
 
-<span style="color:#A78BFA; font-size:1.05em"><strong>Gemada Tamiru</strong></span> is a <span style="color:#60A5FA"><strong>Software Engineer</strong></span> and <span style="color:#02569B"><strong>Flutter Developer</strong></span> at EagleLion System Technology, a graduate of Jimma University Institute of Technology, Ethiopia.
+<span style="color:#A78BFA; font-size:1.05em"><strong>Gemada Tamiru</strong></span> is a <span style="color:#60A5FA"><strong>Software Engineer</strong></span> and <span style="color:#02569B"><strong>Flutter Developer</strong></span> at <a href="https://otech.et/"><strong>OTech Engineering &amp; Technology Solutions PLC</strong></a>, a graduate of Jimma University Institute of Technology, Ethiopia. He previously completed an internship at EagleLion System Technology.
 
 He builds digital solutions at the intersection of clean mobile architecture, full-stack web engineering, and community impact — with a growing focus on AI, on-device ML, and emerging technology. Several of his projects draw on cultural roots in Oromia, weaving Gadaa tradition motifs into modern, polished interfaces for community and nonprofit organizations.
 
@@ -57,7 +57,7 @@ He builds digital solutions at the intersection of clean mobile architecture, fu
 | | |
 |---|---|
 | <img src="https://img.shields.io/badge/Education-111111?style=flat-square&logo=googlescholar&logoColor=A78BFA"/> | Jimma University Institute of Technology |
-| <img src="https://img.shields.io/badge/Company-111111?style=flat-square&logo=flutter&logoColor=02569B"/> | EagleLion System Technology |
+| <img src="https://img.shields.io/badge/Company-111111?style=flat-square&logo=flutter&logoColor=02569B"/> | [OTech Engineering & Technology Solutions PLC](https://otech.et/) |
 | <img src="https://img.shields.io/badge/Location-111111?style=flat-square&logo=googlemaps&logoColor=EA4335"/> | Jimma, Ethiopia |
 | <img src="https://img.shields.io/badge/Contact-111111?style=flat-square&logo=gmail&logoColor=EA4335"/> | [gemedatam@gmail.com](mailto:gemedatam@gmail.com) |
 | <img src="https://img.shields.io/badge/Website-111111?style=flat-square&logo=vercel&logoColor=ffffff"/> | [gemedatam.com](https://gemedatam.com) |
@@ -273,9 +273,10 @@ A personal portfolio site with a dedicated certifications section, <span style="
 | **2020 – 2024** | B.Sc. Software Engineering | Jimma University Institute of Technology | — |
 | **2022** | Self-directed Flutter Study | — | <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/> |
 | **2023** | Full-Stack Developer | Marsa Startup | <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white"/> |
-| **2024** | Flutter Developer | EagleLion System Technology | <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/> |
+| **2024** | Flutter Developer | [OTech Engineering & Technology Solutions PLC](https://otech.et/) | <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/> |
 | **2024** | Teaching Assistant | Jimma University | <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> |
-| **Now** | Open Source · Community Impact | — | <img src="https://img.shields.io/badge/AI-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/Emerging_Tech-7C3AED?style=flat-square&logo=vercel&logoColor=white"/> |
+| **Now** | Software Engineer | [OTech Engineering & Technology Solutions PLC](https://otech.et/) | <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/> |
+| **Ongoing** | Open Source · Community Impact | — | <img src="https://img.shields.io/badge/AI-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/Emerging_Tech-7C3AED?style=flat-square&logo=vercel&logoColor=white"/> |
 
 </div>
 
