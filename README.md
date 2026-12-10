@@ -1,406 +1,275 @@
-<!-- ══════════════════════════════════════════════════════════════ -->
-<!--                  GEMADA TAMIRU · GITHUB PROFILE              -->
-<!-- ══════════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-<!-- ╔══════════════════  ANIMATED HEADER  ══════════════════╗ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0a0f,25:4c1d95,50:7c3aed,75:2563eb,100:0a0a0f&height=280&section=header&text=GEMADA%20TAMIRU&fontSize=76&fontColor=F5F3FF&animation=twinkling&fontAlignY=44&desc=Software%20Engineer%20%C2%B7%20I%20ship%20apps%20people%20actually%20use&descSize=19&descAlignY=67&descAlign=50" alt="Gemada Tamiru"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,20:4c1d95,45:7c3aed,70:2563eb,100:0a0a0f&height=260&section=header&text=GEMEDA%20TAMIRU&fontSize=70&fontColor=FFD700&animation=twinkling&fontAlignY=42&stroke=FBBF24&strokeWidth=1"/>
-
-<!-- ── Role / Tagline typing animation ─────────────────────── -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=750&height=40&lines=Software+Engineer+%C2%B7+Flutter+%26+Full-Stack+Developer;Building+digital+solutions+for+community+impact;Software+Engineer+%40+OTech+%C2%B7+ex-EagleLion+Intern;Open+Source+%7C+AI+%7C+Emerging+Technology" alt="tagline"/>
-</a>
-
-<img width="360" src="https://capsule-render.vercel.app/api?type=rect&color=0:FFD700,50:7C3AED,100:2563EB&height=4&animation=blink&section=footer"/>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=40&lines=Software+Engineer+at+OTech;Flutter+%C2%B7+NestJS+%C2%B7+Next.js+%C2%B7+PostgreSQL;Now+in+testing+on+Google+Play%3A+Garmadu;Building+software+for+Ethiopia%2C+from+Jimma" alt="Intro"/></a>
 
 <br/><br/>
 
-<!-- ── Quick Links ────────────────────────────────────────── -->
-<a href="mailto:gemedatam@gmail.com"><img src="https://img.shields.io/badge/Gmail-gemedatam%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/></a>&nbsp;&nbsp;
-<a href="https://gemedatam.com"><img src="https://img.shields.io/badge/Website-gemedatam.com-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117"/></a>
+<a href="mailto:gemedatam@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=A78BFA"/></a>
+<a href="https://gemedatam.com"><img src="https://img.shields.io/badge/gemedatam.com-0d1117?style=for-the-badge&logo=vercel&logoColor=A78BFA"/></a>
+<a href="https://linkedin.com/in/gemedatamiru"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=A78BFA"/></a>
+<a href="https://t.me/Abbaabiyyaa2"><img src="https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=A78BFA"/></a>
+<a href="https://pub.dev/publishers/gemedatam.com/packages"><img src="https://img.shields.io/badge/pub.dev-0d1117?style=for-the-badge&logo=dart&logoColor=A78BFA"/></a>
 
-<br/><br/>
+<br/>
 
-<a href="https://linkedin.com/in/gemedatamiru"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/></a>&nbsp;&nbsp;
-<a href="https://t.me/Abbaabiyyaa2"><img src="https://img.shields.io/badge/Telegram-Message-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117"/></a>&nbsp;&nbsp;
-<a href="https://pub.dev/publishers/gemedatam.com/packages"><img src="https://img.shields.io/badge/pub.dev-Packages-0175C2?style=for-the-badge&logo=dart&logoColor=white&labelColor=0d1117"/></a>
-
-<br/><br/>
-
-<!-- ── Live Stat Pills ────────────────────────────────────── -->
-<img src="https://komarev.com/ghpvc/?username=Gemeda4927&color=7C3AED&style=for-the-badge&label=Profile+Views&labelColor=0d1117"/>&nbsp;
-<a href="https://github.com/Gemeda4927?tab=followers"><img src="https://img.shields.io/github/followers/Gemeda4927?style=for-the-badge&color=60A5FA&logo=github&logoColor=white&label=Followers&labelColor=0d1117"/></a>&nbsp;
-<a href="https://github.com/Gemeda4927?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FGemeda4927&query=%24.public_repos&label=Repositories&style=for-the-badge&color=A78BFA&logo=github&logoColor=white&labelColor=0d1117"/></a>&nbsp;
-<a href="https://github.com/Gemeda4927"><img src="https://img.shields.io/github/stars/Gemeda4927?style=for-the-badge&color=FBBF24&logo=github&logoColor=white&label=Stars&labelColor=0d1117"/></a>
+<img src="https://komarev.com/ghpvc/?username=Gemeda4927&color=7C3AED&style=flat-square&label=profile+views&labelColor=0d1117"/>
+<a href="https://github.com/Gemeda4927?tab=followers"><img src="https://img.shields.io/github/followers/Gemeda4927?style=flat-square&color=7C3AED&label=followers&labelColor=0d1117"/></a>
+<a href="https://github.com/Gemeda4927?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FGemeda4927&query=%24.public_repos&label=repositories&style=flat-square&color=7C3AED&labelColor=0d1117"/></a>
 
 </div>
 
 <br/>
 
----
-
-
-<!-- ══════════════════  ABOUT  ══════════════════ -->
-
-<img align="right" width="330" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
-
-### About Me
-
-<span style="color:#A78BFA; font-size:1.05em"><strong>Gemada Tamiru</strong></span> is a <span style="color:#60A5FA"><strong>Software Engineer</strong></span> and <span style="color:#02569B"><strong>Flutter Developer</strong></span> at <a href="https://otech.et/"><strong>OTech Engineering &amp; Technology Solutions PLC</strong></a>, a graduate of Jimma University Institute of Technology, Ethiopia. He previously completed an internship at EagleLion System Technology.
-
-He builds digital solutions at the intersection of clean mobile architecture, full-stack web engineering, and community impact — with a growing focus on AI, on-device ML, and emerging technology. Several of his projects draw on cultural roots in Oromia, weaving Gadaa tradition motifs into modern, polished interfaces for community and nonprofit organizations.
-
-<br/>
-
-| | |
-|---|---|
-| <img src="https://img.shields.io/badge/Education-111111?style=flat-square&logo=googlescholar&logoColor=A78BFA"/> | Jimma University Institute of Technology |
-| <img src="https://img.shields.io/badge/Company-111111?style=flat-square&logo=flutter&logoColor=02569B"/> | [OTech Engineering & Technology Solutions PLC](https://otech.et/) |
-| <img src="https://img.shields.io/badge/Location-111111?style=flat-square&logo=googlemaps&logoColor=EA4335"/> | Jimma, Ethiopia |
-| <img src="https://img.shields.io/badge/Contact-111111?style=flat-square&logo=gmail&logoColor=EA4335"/> | [gemedatam@gmail.com](mailto:gemedatam@gmail.com) |
-| <img src="https://img.shields.io/badge/Website-111111?style=flat-square&logo=vercel&logoColor=ffffff"/> | [gemedatam.com](https://gemedatam.com) |
-| <img src="https://img.shields.io/badge/Focus-111111?style=flat-square&logo=tensorflow&logoColor=FF6F00"/> | Flutter · Next.js · Community Tech · AI |
-
-<br/>
-
-**Verified GitHub Achievements**
-
-| <img src="https://img.shields.io/badge/Pull%20Shark-×3-60A5FA?style=flat-square&logo=github&logoColor=white&labelColor=111111"/> | <img src="https://img.shields.io/badge/Quickdraw-Earned-FBBF24?style=flat-square&logo=github&logoColor=white&labelColor=111111"/> | <img src="https://img.shields.io/badge/YOLO-Earned-F472B6?style=flat-square&logo=github&logoColor=white&labelColor=111111"/> |
-|---|---|---|
-
-> *"Write code that serves people."*
-
-<br clear="right"/>
-
----
-
-<!-- ══════════════════  FEATURED PROJECTS  ══════════════════ -->
-
-### Featured Work
-
-<div align="center">
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%23a78bfa" width="26" align="top"/>&nbsp; About me
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="58%" valign="top">
 
-<img src="https://img.shields.io/badge/Gurmuu%20Tola-2E7D32?style=for-the-badge&logo=leaflet&logoColor=FFD700&labelColor=0d1117"/>
-<br/><br/>
-Nonprofit community platform built with <span style="color:#60A5FA"><strong>Next.js</strong></span> and <span style="color:#A78BFA"><strong>Framer Motion</strong></span>, wrapped in a forest-green/gold identity inspired by the Gadaa tradition — featuring a timeline section, event detail modals, an animated programs carousel, and a custom gallery with polished image presentation.
+I build complete products end to end: the Flutter app, the API behind it, the database, and the store listing.
 
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+Most of what I make is for people around me: farmers selling crops, students preparing for exams, job seekers, music lovers, and community groups rooted in Oromo Gadaa tradition.
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
-<img src="https://img.shields.io/badge/Marsa%20Teck-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117"/>
-<br/><br/>
-A digital studio portfolio site with a <span style="color:#EC4899"><strong>dark, cyan/purple/pink glow</strong></span> aesthetic — built on Next.js 15 App Router with a tech-stack showcase, inline SVG illustrations, and custom device mockup components.
-
-<img src="https://img.shields.io/badge/Next.js%2015-000000?style=flat-square&logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+<img src="https://api.iconify.design/lucide/building-2.svg?color=%23a78bfa" width="16" align="top"/>&nbsp; Software Engineer at [OTech Engineering & Technology Solutions PLC](https://otech.et/)<br/>
+<img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23a78bfa" width="16" align="top"/>&nbsp; B.Sc. Software Engineering, Jimma University Institute of Technology<br/>
+<img src="https://api.iconify.design/lucide/map-pin.svg?color=%23a78bfa" width="16" align="top"/>&nbsp; Jimma, Ethiopia<br/>
+<img src="https://api.iconify.design/lucide/flask-conical.svg?color=%23a78bfa" width="16" align="top"/>&nbsp; Exploring on-device ML, AI agents and LLMs
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="42%" valign="top">
 
-<img src="https://img.shields.io/badge/Garmadu%20Church-0A66C2?style=for-the-badge&logo=googleearth&logoColor=white&labelColor=0d1117"/>
-<br/><br/>
-A fully responsive church website built in <span style="color:#61DAFB"><strong>React</strong></span> & <span style="color:#3178C6"><strong>TypeScript</strong></span>, engineered for mobile-first fluidity using `clamp()`-based spacing and `auto-fit` grid layouts.
-
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/Networking%20Exam%20Prep-FBBF24?style=for-the-badge&logo=googlescholar&logoColor=111111&labelColor=0d1117"/>
-<br/><br/>
-A Flutter MCQ exam-prep app for a university networking course, with detailed per-option explanations and a clean, <span style="color:#02569B"><strong>professional, academic UI</strong></span>.
-
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/UserHub-10B981?style=for-the-badge&logo=windowsterminal&logoColor=white&labelColor=0d1117"/>
-<br/><br/>
-A Java Swing desktop application with a <span style="color:#10B981"><strong>custom-painted dark emerald UI</strong></span>, MySQL integration, and a complete login/register/dashboard flow.
-
-<img src="https://img.shields.io/badge/Java%20Swing-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/Certifications%20Portfolio-A78BFA?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117"/>
-<br/><br/>
-A personal portfolio site with a dedicated certifications section, <span style="color:#A78BFA"><strong>centralized data modeling</strong></span>, slug-based routing, and an interactive lightbox viewer.
-
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+```dart
+final gemada = Engineer(
+  mobile:  ['Flutter', 'BLoC', 'Riverpod'],
+  backend: ['NestJS', 'Spring', 'FastAPI'],
+  web:     ['Next.js', 'React', 'TypeScript'],
+  data:    ['PostgreSQL', 'MongoDB', 'Redis'],
+  style:   'Clean Architecture',
+  goal:    'Software for real people',
+);
+```
 
 </td>
 </tr>
 </table>
 
-</div>
-
----
-
-<!-- ══════════════════  GITHUB STATS  ══════════════════ -->
-
-### GitHub Stats &nbsp; <img src="https://img.shields.io/badge/live-60A5FA?style=flat-square&logo=github&logoColor=white&labelColor=111111"/>
-
-<div align="center">
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%23a78bfa" width="26" align="top"/>&nbsp; Now shipping
 
 <table>
 <tr>
-<td>
-<img src="https://github-readme-stats.vercel.app/api?username=Gemeda4927&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=60A5FA&text_color=94A3B8&ring_color=7C3AED&include_all_commits=true&rank_icon=github&custom_title=Stats"/>
+<td width="110" align="center" valign="middle">
+<img src="https://api.iconify.design/lucide/music.svg?color=%23a78bfa" width="64"/>
 </td>
-<td>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gemeda4927&layout=compact&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=94A3B8&langs_count=8&hide=html,css,scss&custom_title=Languages"/>
+<td valign="top">
+
+### [Garmadu](https://github.com/Gemeda4927/garmadu)
+**Music that looks as good as it sounds.** A Flutter streaming app with generative cover art, a spinning-vinyl player, background playback with lock-screen controls, encrypted offline downloads, and new-song alerts. It runs on its own NestJS API with Neon Postgres, keyset-paged charts and rotating refresh tokens.
+
+<img src="https://img.shields.io/badge/Google%20Play-closed%20testing-34A853?style=flat-square&logo=googleplay&logoColor=white&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/version-1.0.0-7C3AED?style=flat-square&labelColor=0d1117"/>
+<a href="https://github.com/Gemeda4927/garmadu"><img src="https://img.shields.io/badge/app-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white&labelColor=0d1117"/></a>
+<a href="https://github.com/Gemeda4927/garmadu-backend"><img src="https://img.shields.io/badge/api-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white&labelColor=0d1117"/></a>
+<img src="https://img.shields.io/badge/db-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white&labelColor=0d1117"/>
+
 </td>
 </tr>
 </table>
 
-<br/>
-
-<img width="72%" src="https://streak-stats.demolab.com?user=Gemeda4927&theme=github-dark-blue&hide_border=true&background=0D1117&ring=7C3AED&fire=FBBF24&currStreakLabel=A78BFA&sideNums=94A3B8&sideLabels=94A3B8&dates=64748B&stroke=7C3AED"/>
-
-<br/><br/>
-
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gemeda4927&custom_title=Contribution+Activity&bg_color=0D1117&color=A78BFA&line=7C3AED&point=FBBF24&area=true&area_color=7C3AED22&hide_border=true"/>
-
-</div>
-
----
-
-<!-- ══════════════════  TROPHIES  ══════════════════ -->
-
-### Trophies
-
-<div align="center">
-<img width="97%" src="https://github-profile-trophy.vercel.app/?username=Gemeda4927&theme=algolia&no-frame=true&margin-w=10&column=7&rank=SECRET,SSS,SS,S,AAA,AA,A,B"/>
-</div>
-
----
-
-<!-- ══════════════════  TECH STACK  ══════════════════ -->
-
-### Tech Stack
-
-<div align="center">
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%23a78bfa" width="26" align="top"/>&nbsp; Featured work
 
 <table>
 <tr>
-<th align="left"> <img src="https://img.shields.io/badge/Mobile-111111?style=flat-square&logo=flutter&logoColor=02569B"/> Mobile & Cross-Platform</th>
-<th align="left"> <img src="https://img.shields.io/badge/Frontend-111111?style=flat-square&logo=react&logoColor=61DAFB"/> Frontend</th>
+<td width="50%" valign="top">
+
+<img src="https://api.iconify.design/lucide/wheat.svg?color=%23a78bfa" width="28"/>
+
+**[Diko](https://github.com/Gemeda4927/diko)**<br/>
+Ethiopia's farm marketplace. Buy grains, vegetables, dairy, livestock and coffee straight from farmers, priced in Birr, with seller chat and AI farming advice.
+
+<a href="https://github.com/Gemeda4927/diko"><img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/></a>
+<a href="https://github.com/Gemeda4927/diko-backend"><img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://api.iconify.design/lucide/briefcase.svg?color=%23a78bfa" width="28"/>
+
+**[Hujii](https://github.com/Gemeda4927/hujii)**<br/>
+Jobs, internships, scholarships and career opportunities in one modern Flutter app, with its own [privacy and account-deletion pages](https://github.com/Gemeda4927/hojii-legal).
+
+<a href="https://github.com/Gemeda4927/hujii"><img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+
+</td>
 </tr>
 <tr>
-<td>
+<td width="50%" valign="top">
+
+<img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23a78bfa" width="28"/>
+
+**[Learnova](https://github.com/Gemeda4927/F-Backend)**<br/>
+A learning platform for university freshmen: courses, enrollments, payments and progress, across a NestJS API, a Spring Boot API, a Flutter app and a Next.js site.
+
+<a href="https://github.com/Gemeda4927/F-Backend"><img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/></a>
+<a href="https://github.com/Gemeda4927/learnova-backend"><img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/></a>
+<a href="https://github.com/Gemeda4927/learnova-mobile"><img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/></a>
+<a href="https://f-fronted.vercel.app"><img src="https://img.shields.io/badge/live-web-000000?style=flat-square&logo=vercel&logoColor=white"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://api.iconify.design/lucide/car.svg?color=%23a78bfa" width="28"/>
+
+**[SmartGarage](https://github.com/Gemeda4927/car-garage-system-web)**<br/>
+Connects car owners with verified garages: maps, bookings, and separate roles for admins, garage owners and car owners.
+
+<a href="https://car-garage-system-web.vercel.app"><img src="https://img.shields.io/badge/live-Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/></a>
+<a href="https://github.com/Gemeda4927/garage-system-api"><img src="https://img.shields.io/badge/Express-339933?style=flat-square&logo=node.js&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://api.iconify.design/lucide/cloud-sun-rain.svg?color=%23a78bfa" width="28"/>
+
+**[HerdGuard AI](https://github.com/Gemeda4927/herdguard)**<br/>
+A Flutter app that predicts drought risk for pastoralists, with maps, location and Firebase.
 
 <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
-<img src="https://img.shields.io/badge/Riverpod-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/BLoC-0553B1?style=flat-square&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hive-FF7043?style=flat-square&logo=hive&logoColor=white"/>
-<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
-<img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white"/>
 
 </td>
-<td>
+<td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white"/>
+<img src="https://api.iconify.design/lucide/sprout.svg?color=%23a78bfa" width="28"/>
 
-</td>
-</tr>
-<tr>
-<th align="left"> <img src="https://img.shields.io/badge/Backend-111111?style=flat-square&logo=node.js&logoColor=339933"/> Backend & Databases</th>
-<th align="left"> <img src="https://img.shields.io/badge/DevOps-111111?style=flat-square&logo=docker&logoColor=2496ED"/> DevOps & Tools</th>
-</tr>
-<tr>
-<td>
+**[Agrilink](https://github.com/Gemeda4927/Agrilink-mobile)**<br/>
+My final-year project: farm management, market access, real-time chat and data-driven insights for farmers, built with BLoC and Clean Architecture.
 
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white"/>
-
-</td>
-<td>
-
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white"/>
-<img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
+<a href="https://agrilink-seven.vercel.app/"><img src="https://img.shields.io/badge/live-web-000000?style=flat-square&logo=vercel&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
 
 </td>
 </tr>
 </table>
 
-</div>
+<details>
+<summary><b>More projects</b></summary>
+<br/>
 
----
+| Project | What it is | Stack |
+|:--|:--|:--|
+| [Gurmuu website](https://github.com/Gemeda4927/gurmuu-website) | Community organization site with events, programs and a gallery, styled after the Gadaa tradition | Next.js · TanStack Query · Framer Motion |
+| [Marsa Teck](https://marsa-teck.vercel.app) | Digital-studio portfolio platform with a dark glow theme | Next.js 15 · Tailwind |
+| [Visionary Fathers](https://visionary-fathers-website.vercel.app) | Website for the Visionary Fathers Awakening Group | Next.js · TypeScript |
+| [Netsanet](https://github.com/Gemeda4927/Netsanet-Women-empower) | Service marketplace supporting women's empowerment | Flutter · BLoC · GoRouter |
+| [ExitPass](https://github.com/Gemeda4927/exitpass-exam-prep) | Software Engineering exit-exam prep with timed exams | Flutter |
+| [C++ Control Flow](https://github.com/Gemeda4927/cplusplus-control-flow) | Interactive C++ lessons with live demos, flowcharts and quizzes | Next.js |
+| [Scrum Poker](https://github.com/Gemeda4927/scrum-poker) | Real-time planning poker API for agile teams | NestJS · TypeScript |
+| [ML roadmap](https://github.com/Gemeda4927/ml) | From math to transformers and LLMs, with notes and models | Python |
+| [Portfolio](https://gammadaagoolloo.vercel.app) | My personal portfolio | Next.js · Framer Motion |
 
-<!-- ══════════════════  CAREER  ══════════════════ -->
+</details>
 
-### Career Timeline
+## <img src="https://api.iconify.design/lucide/workflow.svg?color=%23a78bfa" width="26" align="top"/>&nbsp; How I build
 
-<div align="center">
+```mermaid
+flowchart LR
+    A["A real problem<br/>farmers · students · listeners"] --> B["Design<br/>Figma"]
+    B --> C["Flutter app<br/>BLoC · Clean Architecture"]
+    C <--> D["API<br/>NestJS · Spring · Express"]
+    D <--> E[("Data<br/>PostgreSQL · MongoDB")]
+    C --> F["Tests and CI"]
+    F --> G["Ship<br/>Google Play · Vercel"]
+    G -. feedback .-> A
+```
 
-| Period | Role | Organization | Stack |
-|:------:|:-----|:-------------|:------|
-| **2020 – 2024** | B.Sc. Software Engineering | Jimma University Institute of Technology | — |
-| **2022** | Self-directed Flutter Study | — | <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/> |
-| **2023** | Full-Stack Developer | Marsa Startup | <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white"/> |
-| **2024** | Flutter Developer | [OTech Engineering & Technology Solutions PLC](https://otech.et/) | <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/> |
-| **2024** | Teaching Assistant | Jimma University | <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> |
-| **Now** | Software Engineer | [OTech Engineering & Technology Solutions PLC](https://otech.et/) | <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/> |
-| **Ongoing** | Open Source · Community Impact | — | <img src="https://img.shields.io/badge/AI-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/Emerging_Tech-7C3AED?style=flat-square&logo=vercel&logoColor=white"/> |
-
-</div>
-
----
-
-<!-- ══════════════════  CURRENTLY BUILDING  ══════════════════ -->
-
-### Currently Building
-
-<div align="center">
+## <img src="https://api.iconify.design/lucide/code-xml.svg?color=%23a78bfa" width="26" align="top"/>&nbsp; Tech stack
 
 <table>
 <tr>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=111111"/>
-<br/><sub>On-device ML in Flutter</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/Flutter%20Web-02569B?style=for-the-badge&logo=flutter&logoColor=white&labelColor=111111"/>
-<br/><sub>Production-grade PWAs</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/Flutter%20Desktop-0553B1?style=for-the-badge&logo=flutter&logoColor=white&labelColor=111111"/>
-<br/><sub>Windows · macOS · Linux</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/Flutter%20GPU-7C3AED?style=for-the-badge&logo=flutter&logoColor=white&labelColor=111111"/>
-<br/><sub>Impeller & Custom Rendering</sub>
-</td>
+<td width="140"><img src="https://api.iconify.design/lucide/smartphone.svg?color=%23a78bfa" width="16" align="top"/>&nbsp; <b>Mobile</b></td>
+<td><img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase&theme=dark" height="40"/></td>
+</tr>
+<tr>
+<td><img src="https://api.iconify.design/lucide/globe.svg?color=%23a78bfa" width="16" align="top"/>&nbsp; <b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,vue&theme=dark" height="40"/></td>
+</tr>
+<tr>
+<td><img src="https://api.iconify.design/lucide/server.svg?color=%23a78bfa" width="16" align="top"/>&nbsp; <b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,java,fastapi,python&theme=dark" height="40"/></td>
+</tr>
+<tr>
+<td><img src="https://api.iconify.design/lucide/database.svg?color=%23a78bfa" width="16" align="top"/>&nbsp; <b>Data</b></td>
+<td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase,graphql&theme=dark" height="40"/></td>
+</tr>
+<tr>
+<td><img src="https://api.iconify.design/lucide/terminal.svg?color=%23a78bfa" width="16" align="top"/>&nbsp; <b>DevOps</b></td>
+<td><img src="https://skillicons.dev/icons?i=docker,aws,gcp,githubactions,linux,git&theme=dark" height="40"/></td>
+</tr>
+<tr>
+<td><img src="https://api.iconify.design/lucide/palette.svg?color=%23a78bfa" width="16" align="top"/>&nbsp; <b>Design</b></td>
+<td><img src="https://skillicons.dev/icons?i=figma,vscode,postman&theme=dark" height="40"/></td>
 </tr>
 </table>
 
-</div>
+## <img src="https://api.iconify.design/lucide/route.svg?color=%23a78bfa" width="26" align="top"/>&nbsp; Journey
 
----
+| When | Role | Where |
+|:--|:--|:--|
+| **Now** | Software Engineer | [OTech Engineering & Technology Solutions PLC](https://otech.et/) |
+| **2024** | Teaching Assistant, C++ and Flutter | Jimma University |
+| **2024** | Flutter Developer | [OTech Engineering & Technology Solutions PLC](https://otech.et/) |
+| **Internship** | Software intern | EagleLion System Technology |
+| **2023** | Full-Stack Developer, React · Node.js · AWS | Marsa Startup |
+| **2022** | Taught myself Flutter | — |
+| **2020 – 2024** | B.Sc. Software Engineering | Jimma University Institute of Technology |
 
-<!-- ══════════════════  ACHIEVEMENTS  ══════════════════ -->
-
-### GitHub Achievements
-
-<div align="center">
-
-*Verified badges from the live GitHub profile — not decorations.*
-
-<br/>
-
-<table>
-<tr>
-<th>Achievement</th>
-<th>What GitHub Awards It For</th>
-<th>Count</th>
-<th>Status</th>
-</tr>
-<tr>
-<td><img src="https://img.shields.io/badge/Pull%20Shark-60A5FA?style=flat-square&logo=github&logoColor=white&labelColor=111111"/></td>
-<td>Merged pull requests reviewed by peers</td>
-<td align="center"><strong>×3</strong></td>
-<td align="center"><img src="https://img.shields.io/badge/Earned-22C55E?style=flat-square&labelColor=111111"/></td>
-</tr>
-<tr>
-<td><img src="https://img.shields.io/badge/Quickdraw-FBBF24?style=flat-square&logo=github&logoColor=white&labelColor=111111"/></td>
-<td>Closed an issue or PR within 5 minutes of opening</td>
-<td align="center"><strong>×1</strong></td>
-<td align="center"><img src="https://img.shields.io/badge/Earned-22C55E?style=flat-square&labelColor=111111"/></td>
-</tr>
-<tr>
-<td><img src="https://img.shields.io/badge/YOLO-F472B6?style=flat-square&logo=github&logoColor=white&labelColor=111111"/></td>
-<td>Merged a pull request without a code review</td>
-<td align="center"><strong>×1</strong></td>
-<td align="center"><img src="https://img.shields.io/badge/Earned-22C55E?style=flat-square&labelColor=111111"/></td>
-</tr>
-</table>
-
-</div>
-
----
-
-<!-- ══════════════════  ANALYTICS  ══════════════════ -->
-
-### Contribution Analytics
+## <img src="https://api.iconify.design/lucide/chart-no-axes-combined.svg?color=%23a78bfa" width="26" align="top"/>&nbsp; GitHub activity
 
 <div align="center">
 
-<img width="94%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gemeda4927&theme=github_dark"/>
+<img width="100%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details"/>
 
-<br/>
+<img width="32%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats"/>
+<img width="32%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language"/>
+<img width="32%" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most committed language"/>
 
-<table>
-<tr>
-<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Gemeda4927&theme=github_dark"/></td>
-<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gemeda4927&theme=github_dark"/></td>
-<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Gemeda4927&theme=github_dark"/></td>
-</tr>
-</table>
-
-<br/>
-
-<!-- Snake: enable via https://github.com/Platane/snk -->
-<img src="https://raw.githubusercontent.com/Gemeda4927/Gemeda4927/output/github-contribution-grid-snake-dark.svg" width="94%" alt="contribution snake"/>
-
-</div>
-
----
-
-<!-- ══════════════════  FOOTER  ══════════════════ -->
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2d1b69,50:1a1060,100:0a0a0f&height=150&section=footer&animation=twinkling"/>
-
-<br/>
-
-**Open to Flutter roles, full-stack collaborations, open-source contributions, and speaking at events.**
-
-<br/>
-
-<a href="mailto:gemedatam@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111"/></a>&nbsp;
-<a href="https://gemedatam.com"><img src="https://img.shields.io/badge/Website-gemedatam.com-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=111111"/></a>&nbsp;
-<a href="https://github.com/Gemeda4927"><img src="https://img.shields.io/badge/@Gemeda4927-ffffff?style=for-the-badge&logo=github&logoColor=black&labelColor=111111"/></a>&nbsp;
-<a href="https://linkedin.com/in/gemedatamiru"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111"/></a>&nbsp;
-<a href="https://t.me/Abbaabiyyaa2"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=111111"/></a>
+<img width="80%" src="https://streak-stats.demolab.com?user=Gemeda4927&theme=github-dark-blue&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA&sideNums=E6EDF3&sideLabels=94A3B8&dates=64748B&stroke=30363D" alt="Streak"/>
 
 <br/><br/>
 
-<sub>All stat cards pull live data from GitHub on every page load — no static numbers.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gemeda4927/Gemeda4927/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gemeda4927/Gemeda4927/output/github-snake.svg"/>
+  <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/Gemeda4927/Gemeda4927/output/github-snake-dark.svg"/>
+</picture>
+
+<sub>Stat cards and the snake are rebuilt every day by GitHub Actions in this repo.</sub>
+
+</div>
+
+## <img src="https://api.iconify.design/lucide/handshake.svg?color=%23a78bfa" width="26" align="top"/>&nbsp; Let's build something people love
+
+<div align="center">
+
+Open to Flutter and full-stack roles, freelance projects, open-source collaboration, and speaking at events.
+
+<br/>
+
+<a href="mailto:gemedatam@gmail.com"><img src="https://api.iconify.design/lucide/mail.svg?color=%23a78bfa" width="30"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://gemedatam.com"><img src="https://api.iconify.design/lucide/globe.svg?color=%23a78bfa" width="30"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://linkedin.com/in/gemedatamiru"><img src="https://api.iconify.design/lucide/linkedin.svg?color=%23a78bfa" width="30"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://t.me/Abbaabiyyaa2"><img src="https://api.iconify.design/lucide/send.svg?color=%23a78bfa" width="30"/></a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,50:4c1d95,100:2563eb&height=120&section=footer" alt=""/>
 
 </div>
