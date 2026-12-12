@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0a0f,25:4c1d95,50:7c3aed,75:2563eb,100:0a0a0f&height=280&section=header&text=GEMADA%20TAMIRU&fontSize=76&fontColor=F5F3FF&animation=twinkling&fontAlignY=44&desc=Software%20Engineer%20%C2%B7%20I%20ship%20apps%20people%20actually%20use&descSize=19&descAlignY=67&descAlign=50" alt="Gemada Tamiru"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=40&lines=Software+Engineer+at+OTech;Flutter+%C2%B7+NestJS+%C2%B7+Next.js+%C2%B7+PostgreSQL;Now+in+testing+on+Google+Play%3A+Garmadu;Building+software+for+Ethiopia%2C+from+Jimma" alt="Intro"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=40&lines=Software+Engineer+at+OTech;Flutter+%C2%B7+NestJS+%C2%B7+Next.js+%C2%B7+PostgreSQL;Two+apps+heading+to+Google+Play%3A+Biibbee+and+Garmadu;Biibbee%3A+learn+AI+one+lesson+at+a+time;Building+software+for+Ethiopia%2C+from+Jimma" alt="Intro"/></a>
 
 <br/><br/>
 
@@ -10,7 +10,6 @@
 <a href="https://gemedatam.com"><img src="https://img.shields.io/badge/gemedatam.com-0d1117?style=for-the-badge&logo=vercel&logoColor=A78BFA"/></a>
 <a href="https://linkedin.com/in/gemedatamiru"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=A78BFA"/></a>
 <a href="https://t.me/Abbaabiyyaa2"><img src="https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=A78BFA"/></a>
-<a href="https://pub.dev/publishers/gemedatam.com/packages"><img src="https://img.shields.io/badge/pub.dev-0d1117?style=for-the-badge&logo=dart&logoColor=A78BFA"/></a>
 
 <br/>
 
@@ -62,22 +61,42 @@ final gemada = Engineer(
 <table>
 <tr>
 <td width="110" align="center" valign="middle">
+<img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23a78bfa" width="64"/>
+</td>
+<td valign="top">
+
+### Biibbee: Learn AI
+**AI from zero to agents, one short lesson at a time.** A Flutter learning app with three levels (Beginner, Intermediate, Advanced), voice lessons you can speed up and resume, clean written notes on the same screen, quizzes that explain every answer, and green ticks as you progress. It runs on its own NestJS and PostgreSQL API with JWT auth, an admin panel and Swagger docs, deployed on Render.
+
+<img src="https://img.shields.io/badge/Google%20Play-in%20review-34A853?style=flat-square&logo=googleplay&logoColor=white&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/version-1.0.0-7C3AED?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/app-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/api-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/orm-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/host-Render-46E3B7?style=flat-square&logo=render&logoColor=white&labelColor=0d1117"/>
+
+</td>
+</tr>
+<tr>
+<td width="110" align="center" valign="middle">
 <img src="https://api.iconify.design/lucide/music.svg?color=%23a78bfa" width="64"/>
 </td>
 <td valign="top">
 
-### [Garmadu](https://github.com/Gemeda4927/garmadu)
+### Garmadu
 **Music that looks as good as it sounds.** A Flutter streaming app with generative cover art, a spinning-vinyl player, background playback with lock-screen controls, encrypted offline downloads, and new-song alerts. It runs on its own NestJS API with Neon Postgres, keyset-paged charts and rotating refresh tokens.
 
 <img src="https://img.shields.io/badge/Google%20Play-closed%20testing-34A853?style=flat-square&logo=googleplay&logoColor=white&labelColor=0d1117"/>
 <img src="https://img.shields.io/badge/version-1.0.0-7C3AED?style=flat-square&labelColor=0d1117"/>
-<a href="https://github.com/Gemeda4927/garmadu"><img src="https://img.shields.io/badge/app-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white&labelColor=0d1117"/></a>
-<a href="https://github.com/Gemeda4927/garmadu-backend"><img src="https://img.shields.io/badge/api-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white&labelColor=0d1117"/></a>
+<img src="https://img.shields.io/badge/app-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/api-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white&labelColor=0d1117"/>
 <img src="https://img.shields.io/badge/db-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white&labelColor=0d1117"/>
 
 </td>
 </tr>
 </table>
+
+<sub>Source for these two apps is private while they are in testing.</sub>
 
 ## <img src="https://api.iconify.design/lucide/layers.svg?color=%23a78bfa" width="26" align="top"/>&nbsp; Featured work
 
@@ -87,22 +106,24 @@ final gemada = Engineer(
 
 <img src="https://api.iconify.design/lucide/wheat.svg?color=%23a78bfa" width="28"/>
 
-**[Diko](https://github.com/Gemeda4927/diko)**<br/>
+**Diko**<br/>
 Ethiopia's farm marketplace. Buy grains, vegetables, dairy, livestock and coffee straight from farmers, priced in Birr, with seller chat and AI farming advice.
 
-<a href="https://github.com/Gemeda4927/diko"><img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/></a>
-<a href="https://github.com/Gemeda4927/diko-backend"><img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/source-private-30363D?style=flat-square"/>
 
 </td>
 <td width="50%" valign="top">
 
 <img src="https://api.iconify.design/lucide/briefcase.svg?color=%23a78bfa" width="28"/>
 
-**[Hujii](https://github.com/Gemeda4927/hujii)**<br/>
+**Hujii**<br/>
 Jobs, internships, scholarships and career opportunities in one modern Flutter app, with its own [privacy and account-deletion pages](https://github.com/Gemeda4927/hojii-legal).
 
-<a href="https://github.com/Gemeda4927/hujii"><img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
 <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+<img src="https://img.shields.io/badge/source-private-30363D?style=flat-square"/>
 
 </td>
 </tr>
@@ -169,11 +190,11 @@ My final-year project: farm management, market access, real-time chat and data-d
 | [Marsa Teck](https://marsa-teck.vercel.app) | Digital-studio portfolio platform with a dark glow theme | Next.js 15 · Tailwind |
 | [Visionary Fathers](https://visionary-fathers-website.vercel.app) | Website for the Visionary Fathers Awakening Group | Next.js · TypeScript |
 | [Netsanet](https://github.com/Gemeda4927/Netsanet-Women-empower) | Service marketplace supporting women's empowerment | Flutter · BLoC · GoRouter |
-| [ExitPass](https://github.com/Gemeda4927/exitpass-exam-prep) | Software Engineering exit-exam prep with timed exams | Flutter |
+| ExitPass | Software Engineering exit-exam prep with timed exams | Flutter |
 | [C++ Control Flow](https://github.com/Gemeda4927/cplusplus-control-flow) | Interactive C++ lessons with live demos, flowcharts and quizzes | Next.js |
 | [Scrum Poker](https://github.com/Gemeda4927/scrum-poker) | Real-time planning poker API for agile teams | NestJS · TypeScript |
 | [ML roadmap](https://github.com/Gemeda4927/ml) | From math to transformers and LLMs, with notes and models | Python |
-| [Portfolio](https://gammadaagoolloo.vercel.app) | My personal portfolio | Next.js · Framer Motion |
+| [Portfolio](https://gemedatam.com) | My personal portfolio | Next.js · Framer Motion |
 
 </details>
 
