@@ -1,21 +1,20 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0a0f,25:4c1d95,50:7c3aed,75:2563eb,100:0a0a0f&height=280&section=header&text=GEMADA%20TAMIRU&fontSize=76&fontColor=F5F3FF&animation=twinkling&fontAlignY=44&desc=Software%20Engineer%20%C2%B7%20I%20ship%20apps%20people%20actually%20use&descSize=19&descAlignY=67&descAlign=50" alt="Gemada Tamiru"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0a0f,25:4c1d95,50:7c3aed,75:2563eb,100:0a0a0f&height=280&section=header&text=GEMEDA%20TAMIRU&fontSize=76&fontColor=F5F3FF&animation=twinkling&fontAlignY=44&desc=Software%20Engineer%20%C2%B7%20I%20ship%20apps%20people%20actually%20use&descSize=19&descAlignY=67&descAlign=50" alt="Gemeda Tamiru"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=40&lines=Software+Engineer+at+OTech;Flutter+%C2%B7+NestJS+%C2%B7+Next.js+%C2%B7+PostgreSQL;Two+apps+heading+to+Google+Play%3A+Biibbee+and+Garmadu;Biibbee%3A+learn+AI+one+lesson+at+a+time;Building+software+for+Ethiopia%2C+from+Jimma" alt="Intro"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=40&lines=Software+Engineer+at+OTech;Flutter+%C2%B7+NestJS+%C2%B7+Next.js+%C2%B7+PostgreSQL;Two+apps+heading+to+Google+Play%3A+Biibbee+and+Garmadu;Biibbee%3A+learn+AI+one+lesson+at+a+time;Building+software+for+Ethiopia%2C+from+Addis+Ababa" alt="Intro"/></a>
 
 <br/><br/>
 
 <a href="mailto:gemedatam@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=A78BFA"/></a>
 <a href="https://gemedatam.com"><img src="https://img.shields.io/badge/gemedatam.com-0d1117?style=for-the-badge&logo=vercel&logoColor=A78BFA"/></a>
-<a href="https://linkedin.com/in/gemedatamiru"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=A78BFA"/></a>
+<a href="https://linkedin.com/in/gemeda-tamiru-003411291"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=A78BFA"/></a>
 <a href="https://t.me/Abbaabiyyaa2"><img src="https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=A78BFA"/></a>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=Gemeda4927&color=7C3AED&style=flat-square&label=profile+views&labelColor=0d1117"/>
 <a href="https://github.com/Gemeda4927?tab=followers"><img src="https://img.shields.io/github/followers/Gemeda4927?style=flat-square&color=7C3AED&label=followers&labelColor=0d1117"/></a>
-<a href="https://github.com/Gemeda4927?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FGemeda4927&query=%24.public_repos&label=repositories&style=flat-square&color=7C3AED&labelColor=0d1117"/></a>
 
 </div>
 
@@ -35,14 +34,14 @@ Most of what I make is for people around me: farmers selling crops, students pre
 
 <img src="https://api.iconify.design/lucide/building-2.svg?color=%23a78bfa" width="16" align="top"/>&nbsp; Software Engineer at [OTech Engineering & Technology Solutions PLC](https://otech.et/)<br/>
 <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23a78bfa" width="16" align="top"/>&nbsp; B.Sc. Software Engineering, Jimma University Institute of Technology<br/>
-<img src="https://api.iconify.design/lucide/map-pin.svg?color=%23a78bfa" width="16" align="top"/>&nbsp; Jimma, Ethiopia<br/>
+<img src="https://api.iconify.design/lucide/map-pin.svg?color=%23a78bfa" width="16" align="top"/>&nbsp; Addis Ababa, Ethiopia<br/>
 <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%23a78bfa" width="16" align="top"/>&nbsp; Exploring on-device ML, AI agents and LLMs
 
 </td>
 <td width="42%" valign="top">
 
 ```dart
-final gemada = Engineer(
+final gemeda = Engineer(
   mobile:  ['Flutter', 'BLoC', 'Riverpod'],
   backend: ['NestJS', 'Spring', 'FastAPI'],
   web:     ['Next.js', 'React', 'TypeScript'],
@@ -194,7 +193,7 @@ My final-year project: farm management, market access, real-time chat and data-d
 | [C++ Control Flow](https://github.com/Gemeda4927/cplusplus-control-flow) | Interactive C++ lessons with live demos, flowcharts and quizzes | Next.js |
 | [Scrum Poker](https://github.com/Gemeda4927/scrum-poker) | Real-time planning poker API for agile teams | NestJS · TypeScript |
 | [ML roadmap](https://github.com/Gemeda4927/ml) | From math to transformers and LLMs, with notes and models | Python |
-| [Portfolio](https://gemedatam.com) | My personal portfolio | Next.js · Framer Motion |
+| [Portfolio](https://gemedatam.com) | My personal portfolio | Next.js · Tailwind |
 
 </details>
 
@@ -249,8 +248,8 @@ flowchart LR
 | **2024** | Flutter Developer | [OTech Engineering & Technology Solutions PLC](https://otech.et/) |
 | **Internship** | Software intern | EagleLion System Technology |
 | **2023** | Full-Stack Developer, React · Node.js · AWS | Marsa Startup |
-| **2022** | Taught myself Flutter | — |
-| **2020 – 2024** | B.Sc. Software Engineering | Jimma University Institute of Technology |
+| **2022** | Taught myself Flutter | |
+| **2022 to 2026** | B.Sc. Software Engineering | Jimma University Institute of Technology |
 
 ## <img src="https://api.iconify.design/lucide/chart-no-axes-combined.svg?color=%23a78bfa" width="26" align="top"/>&nbsp; GitHub activity
 
@@ -286,7 +285,7 @@ Open to Flutter and full-stack roles, freelance projects, open-source collaborat
 
 <a href="mailto:gemedatam@gmail.com"><img src="https://api.iconify.design/lucide/mail.svg?color=%23a78bfa" width="30"/></a>&nbsp;&nbsp;&nbsp;
 <a href="https://gemedatam.com"><img src="https://api.iconify.design/lucide/globe.svg?color=%23a78bfa" width="30"/></a>&nbsp;&nbsp;&nbsp;
-<a href="https://linkedin.com/in/gemedatamiru"><img src="https://api.iconify.design/lucide/linkedin.svg?color=%23a78bfa" width="30"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://linkedin.com/in/gemeda-tamiru-003411291"><img src="https://api.iconify.design/lucide/linkedin.svg?color=%23a78bfa" width="30"/></a>&nbsp;&nbsp;&nbsp;
 <a href="https://t.me/Abbaabiyyaa2"><img src="https://api.iconify.design/lucide/send.svg?color=%23a78bfa" width="30"/></a>
 
 <br/><br/>
